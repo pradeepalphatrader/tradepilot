@@ -1,42 +1,8 @@
-const version="00e23534b9b8ff20c014",files=["THIRD_PARTY_NOTICES.txt","assets/Darshan-Bs6eN2W_.css","assets/Darshan-wdxwIqH4.js","assets/Studio-CHNzyYJG.css","assets/Studio-h2mH2fUp.js","assets/index-BWy_T3Lp.css","assets/index-BohY-DWD.js","assets/manrope-latin-wght-normal-B6Sd7_ZV.woff2","assets/minimize-BbSt7lZp.js","assets/noto-serif-telugu-telugu-wght-normal-D5ayclsk.woff2","icon-180.png","icon-192.png","icon-512.png","icon.svg","index.html","manifest.webmanifest"];
-// Only built assets are allowed. Never persist runtime URLs or user data.
-const prefix = "tradepilot-shell-",
-  name = prefix + version;
-const root = self.registration.scope;
-const urls = new Set(files.map((path) => new URL(path, root).href));
-self.addEventListener("install", (event) => {
-  event.waitUntil(
-    caches
-      .open(name)
-      .then((cache) =>
-        cache.addAll(
-          [...urls].map(
-            (url) => new Request(url, { cache: "reload", credentials: "omit" }),
-          ),
-        ),
-      ),
-  );
-});
-// The default waiting lifecycle lets existing tabs finish with their own assets.
-self.addEventListener("activate", (event) => {
-  event.waitUntil(
-    (async () => {
-      for (const key of await caches.keys())
-        if (key.startsWith(prefix) && key !== name) await caches.delete(key);
-      await self.clients.claim();
-    })(),
-  );
-});
-self.addEventListener("fetch", (event) => {
-  const request = event.request;
-  if (request.method !== "GET") return;
-  const path = request.url.split("#")[0];
-  const url = path === root ? root + "index.html" : path;
-  if (!urls.has(url)) return;
-  event.respondWith(
-    caches
-      .open(name)
-      .then((cache) => cache.match(url))
-      .then((response) => response || fetch(request)),
-  );
-});
+const version="5d7c237406c131fe0231",files=["THIRD_PARTY_NOTICES.txt","assets/Darshan-Bs6eN2W_.css","assets/Darshan-CW17RNX3.js","assets/Studio-CHNzyYJG.css","assets/Studio-Dv9aUk4G.js","assets/index-B4QcGJiy.css","assets/index-DZ9uYIkz.js","assets/manrope-latin-wght-normal-B6Sd7_ZV.woff2","assets/minimize-B98h_Inc.js","assets/noto-serif-telugu-telugu-wght-normal-D5ayclsk.woff2","icon-180.png","icon-192.png","icon-512.png","icon.svg","index.html","manifest.webmanifest"];
+// Retire the offline shell installed by earlier TradePilot releases.
+self.addEventListener("install",()=>self.skipWaiting());
+self.addEventListener("activate",event=>event.waitUntil((async()=>{
+ await Promise.all((await caches.keys()).filter(name=>name.startsWith("tradepilot-shell-")).map(name=>caches.delete(name)));
+ await self.clients.claim();
+ await self.registration.unregister();
+})()));
