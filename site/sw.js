@@ -1,4 +1,4 @@
-const version="6235c2c636fdca73f233",files=["THIRD_PARTY_NOTICES.txt","assets/Darshan-BSu6SmUu.js","assets/Darshan-Bs6eN2W_.css","assets/Studio-1rjQTLvh.js","assets/Studio-CHNzyYJG.css","assets/index-qso40Dq2.js","assets/index-yDC_C_pT.css","assets/manrope-latin-wght-normal-B6Sd7_ZV.woff2","assets/minimize-BdFKGoUv.js","assets/noto-serif-telugu-telugu-wght-normal-D5ayclsk.woff2","icon-180.png","icon-192.png","icon-512.png","icon.svg","index.html","manifest.webmanifest"];
+const version="00e23534b9b8ff20c014",files=["THIRD_PARTY_NOTICES.txt","assets/Darshan-Bs6eN2W_.css","assets/Darshan-wdxwIqH4.js","assets/Studio-CHNzyYJG.css","assets/Studio-h2mH2fUp.js","assets/index-BWy_T3Lp.css","assets/index-BohY-DWD.js","assets/manrope-latin-wght-normal-B6Sd7_ZV.woff2","assets/minimize-BbSt7lZp.js","assets/noto-serif-telugu-telugu-wght-normal-D5ayclsk.woff2","icon-180.png","icon-192.png","icon-512.png","icon.svg","index.html","manifest.webmanifest"];
 // Only built assets are allowed. Never persist runtime URLs or user data.
 const prefix = "tradepilot-shell-",
   name = prefix + version;
