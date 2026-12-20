@@ -1,0 +1,14 @@
+{
+  "id": "./",
+  "start_url": "./",
+  "scope": "./",
+  "name": "TradePilot Trading Toolkit",
+  "short_name": "TradePilot",
+  "display": "standalone",
+  "theme_color": "#090f19",
+  "background_color": "#090f19",
+  "icons": [
+    { "src": "icon-192.png", "type": "image/png", "sizes": "192x192" },
+    { "src": "icon-512.png", "type": "image/png", "sizes": "512x512" }
+  ]
+}
