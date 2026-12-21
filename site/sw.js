@@ -1,4 +1,4 @@
-const version="0b698676a17a1721587d",files=["THIRD_PARTY_NOTICES.txt","assets/Darshan-B9FwNxe0.js","assets/Darshan-Cx9ytJGV.css","assets/Studio-BE02gPjy.js","assets/Studio-CHNzyYJG.css","assets/index-C_5ZKEWZ.css","assets/index-g714rOa-.js","assets/manrope-latin-wght-normal-B6Sd7_ZV.woff2","assets/minimize-DxTr0rA4.js","assets/noto-serif-telugu-telugu-wght-normal-D5ayclsk.woff2","icon-180.png","icon-192.png","icon-512.png","icon.svg","index.html","manifest.webmanifest"];
+const version="02a4994a77fff69e9f7d",files=["THIRD_PARTY_NOTICES.txt","assets/Darshan-Cx9ytJGV.css","assets/Darshan-Z6eZdLsK.js","assets/Studio-BAY7dHyZ.js","assets/Studio-Bmn5Q6z-.css","assets/index-DkcVaGEE.js","assets/index-Dr0H_Zis.css","assets/manrope-latin-wght-normal-B6Sd7_ZV.woff2","assets/minimize-DvI59zaK.js","assets/noto-serif-telugu-telugu-wght-normal-D5ayclsk.woff2","icon-180.png","icon-192.png","icon-512.png","icon.svg","index.html","manifest.webmanifest"];
 // Retire the offline shell installed by earlier TradePilot releases.
 self.addEventListener("install",()=>self.skipWaiting());
 self.addEventListener("activate",event=>event.waitUntil((async()=>{
